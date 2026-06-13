@@ -1,0 +1,34 @@
+[
+  {
+    "id": "pile_rna_isoforms",
+    "title": "Why RNA isoforms are biology's hidden vocabulary",
+    "url": "https://www.linkedin.com/posts/rna-isoforms-deep-dive",
+    "source": "LinkedIn",
+    "topic": "RNA biology",
+    "summary": "A long-form post on how a single gene encodes many RNA isoforms through alternative splicing, and why isoform-level data is reshaping how we read the genome."
+  },
+  {
+    "id": "pile_laion_emotion",
+    "title": "Do They See What We See? | LAION",
+    "url": "https://laion.ai/blog/do-they-see-what-we-see/",
+    "source": "laion.ai",
+    "topic": "AI emotion recognition",
+    "summary": "LAION explores whether vision-language models perceive human emotion the way people do, and where their reads of facial affect diverge from human raters."
+  },
+  {
+    "id": "pile_iitb_community",
+    "title": "What four years at IIT Bombay actually taught me",
+    "url": "https://www.linkedin.com/posts/iitb-community-reflection",
+    "source": "LinkedIn",
+    "topic": "campus life",
+    "summary": "A reflective community post on hostel life, the people, and the lessons that stuck long after the coursework faded."
+  },
+  {
+    "id": "pile_pg_great_work",
+    "title": "How to Do Great Work",
+    "url": "https://paulgraham.com/greatwork.html",
+    "source": "paulgraham.com",
+    "topic": "productivity",
+    "summary": "Paul Graham on choosing work you have a natural aptitude for, following curiosity, and the compounding value of consistent effort on hard problems."
+  }
+]

@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Generated audio
+backend/static/audio/*.wav
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
